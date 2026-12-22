@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated output and builds
+recovered_files/
+build/
+dist/
+*.log
+
+# Forensic images should be reviewed before sharing
+*.raw
+*.dd
+*.img
+*.E01
+*.e01
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
